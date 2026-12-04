@@ -1,0 +1,12 @@
+{
+    "qaoa_depth": 1,
+    "gamma": [
+        0.7222939223910053
+    ],
+    "beta": [
+        1.359244945411367
+    ],
+    "expected_energy": -0.06405576531449267,
+    "energy_scale": 0.03274821586846189,
+    "circuit_evaluations": 680
+}

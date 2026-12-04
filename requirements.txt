@@ -1,0 +1,7 @@
+qiskit==2.6.2
+qiskit-aer==0.18.4
+numpy==2.5.5
+scipy==1.18.1
+pandas
+matplotlib
+yfinance
